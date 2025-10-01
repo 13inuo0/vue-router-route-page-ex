@@ -29,3 +29,4 @@ npm run build
 ```
 # vue-router-scss-ex
 # vue-router-route-page-ex
+# vue-router-route-page-ex
